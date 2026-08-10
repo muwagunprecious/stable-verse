@@ -1,0 +1,79 @@
+/* STABLE VERSE — LIGHT BLUE & WHITE DESIGN SYSTEM TOKENS */
+:root {
+  --color-lightblue: #38BDF8;
+  --color-lightblue-dark: #0284C7;
+  --color-lightblue-light: #E0F2FE;
+  --color-midnight: #070F1E;
+  --color-midnight-surface: #0B172A;
+  --color-midnight-card: #111F38;
+  --color-porcelain: #F8FAF9;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--color-midnight);
+  color: #F8FAFC;
+  letter-spacing: -0.01em;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Custom Overrides */
+.bg-lightblue {
+  background-color: var(--color-lightblue) !important;
+}
+.bg-lightblue-dark {
+  background-color: var(--color-lightblue-dark) !important;
+}
+.bg-lemon {
+  background-color: var(--color-lightblue) !important;
+}
+.text-lightblue {
+  color: var(--color-lightblue) !important;
+}
+.text-lemon {
+  color: var(--color-lightblue) !important;
+}
+.border-lightblue {
+  border-color: var(--color-lightblue) !important;
+}
+.border-lemon {
+  border-color: var(--color-lightblue) !important;
+}
+.bg-midnight {
+  background-color: var(--color-midnight) !important;
+}
+.bg-porcelain {
+  background-color: var(--color-porcelain) !important;
+}
+
+/* Feature Tab Active Pill */
+.ft-tab.active {
+  background-color: #FFFFFF !important;
+  color: #0F172A !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+/* Sandbox Tab Active Pill */
+.sb-btn.active {
+  background-color: var(--color-lightblue) !important;
+  color: #070F1E !important;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #070F1E;
+}
+::-webkit-scrollbar-thumb {
+  background: #1E293B;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-lightblue);
+}

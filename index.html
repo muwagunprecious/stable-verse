@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stable Verse — Grow your creator business without limits</title>
+  <meta name="description" content="Turn your expertise into a global brand. Sell digital products, build portfolios, manage events, track inventory, and find remote tech jobs." />
+  
+  <!-- Favicon: Modern Interlocking Geometric S-V Monogram -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='28' fill='%2338BDF8'/><path d='M30 35 C30 26, 40 24, 52 24 L70 24 C76 24, 78 28, 74 34 L45 74 C40 80, 26 78, 26 68 L26 64 C26 54, 38 52, 54 52 L72 52' stroke='%23070F1E' stroke-width='10' stroke-linecap='round' stroke-linejoin='round' fill='none'/></svg>" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            lightblue: '#38BDF8',
+            'lightblue-dark': '#0284C7',
+            'lightblue-light': '#E0F2FE',
+            midnight: '#070F1E',
+            'midnight-surface': '#0B172A',
+            'midnight-card': '#111F38',
+            porcelain: '#F8FAF9',
+          },
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body class="bg-midnight text-slate-100 font-sans antialiased selection:bg-lightblue selection:text-slate-950">
+
+  <!-- FLOATING NAVIGATION BAR -->
+  <header class="sticky top-5 z-50 max-w-7xl mx-auto px-4 sm:px-6 transition-all duration-300">
+    <div class="bg-white/95 backdrop-blur-xl text-slate-900 shadow-xl shadow-slate-950/10 rounded-full px-7 py-3 flex items-center justify-between border border-slate-200/80">
+      
+      <!-- Brand Logo -->
+      <a href="#" class="flex items-center gap-2.5 group">
+        <div class="w-9 h-9 rounded-xl bg-slate-950 text-lightblue flex items-center justify-center font-black shadow-md group-hover:scale-105 transition-transform p-1.5 border border-slate-800">
+          <svg class="w-full h-full text-lightblue" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M25 32 C25 22, 38 20, 52 20 L74 20 C82 20, 84 26, 78 34 L42 74 C34 82, 22 78, 22 66 L22 62 C22 50, 36 48, 54 48 L76 48" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="76" cy="74" r="7" fill="currentColor" />
+          </svg>
+        </div>
+        <span class="font-display font-extrabold text-xl text-slate-950 tracking-tight">
+          stable<span class="text-sky-500 font-bold">verse</span>
+        </span>
+      </a>
+
+      <!-- Center Dropdown Nav Links -->
+      <nav class="hidden md:flex items-center gap-9 text-sm font-semibold text-slate-700">
+        <div class="relative group cursor-pointer py-1 flex items-center gap-1.5 hover:text-slate-950 transition-colors">
+          <span>Products</span>
+          <svg class="w-3.5 h-3.5 text-slate-400 group-hover:rotate-180 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
+          
+          <!-- Dropdown Menu -->
+          <div class="absolute top-full left-1/2 -translate-x-1/2 mt-3 w-80 bg-white rounded-3xl p-3 shadow-2xl border border-slate-100 opacity-0 group-hover:opacity-100 pointer-events-none group-hover:pointer-events-auto transition-all duration-200 space-y-1">
+            <a href="#demo" class="flex items-center gap-3.5 p-3 rounded-2xl hover:bg-slate-50 transition-colors">
+              <span class="w-9 h-9 rounded-xl bg-lightblue-light text-lightblue-dark flex items-center justify-center text-base font-bold">🛍️</span>
+              <div>
+                <div class="font-bold text-slate-950 text-sm">Storefront & Courses</div>
+                <div class="text-[11px] text-slate-500 font-normal">Sell e-books, videos & digital assets</div>
+              </div>
+            </a>
+            <a href="#demo" class="flex items-center gap-3.5 p-3 rounded-2xl hover:bg-slate-50 transition-colors">
+              <span class="w-9 h-9 rounded-xl bg-slate-100 text-slate-950 flex items-center justify-center text-base font-bold">🎨</span>
+              <div>
+                <div class="font-bold text-slate-950 text-sm">Portfolio Creator</div>
+                <div class="text-[11px] text-slate-500 font-normal">No-code portfolio website builder</div>
+              </div>
+            </a>
+            <a href="#demo" class="flex items-center gap-3.5 p-3 rounded-2xl hover:bg-slate-50 transition-colors">
+              <span class="w-9 h-9 rounded-xl bg-lightblue-light text-lightblue-dark flex items-center justify-center text-base font-bold">🔗</span>
+              <div>
+                <div class="font-bold text-slate-950 text-sm">Smart Links</div>
+                <div class="text-[11px] text-slate-500 font-normal">Branded link-in-bio pages</div>
+              </div>
+            </a>
+            <a href="#demo" class="flex items-center gap-3.5 p-3 rounded-2xl hover:bg-slate-50 transition-colors">
+              <span class="w-9 h-9 rounded-xl bg-slate-100 text-slate-950 flex items-center justify-center text-base font-bold">🎟️</span>
+              <div>
+                <div class="font-bold text-slate-950 text-sm">Event Ticketing</div>
+                <div class="text-[11px] text-slate-500 font-normal">QR code event passes & RSVP</div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="relative group cursor-pointer py-1 flex items-center gap-1.5 hover:text-slate-950 transition-colors">
+          <span>Resources</span>
+          <svg class="w-3.5 h-3.5 text-slate-400 group-hover:rotate-180 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
+        </div>
+
+        <a href="#creators" class="hover:text-slate-950 transition-colors">Blog</a>
+        <a href="#pricing" class="hover:text-slate-950 transition-colors">Contact Us</a>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="flex items-center gap-3">
+        <button id="nav-login-btn" class="px-5 py-2.5 rounded-full text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 transition-all">
+          Login
+        </button>
+        <button id="nav-signup-btn" class="px-6 py-2.5 rounded-full text-xs font-bold text-white bg-slate-950 hover:bg-slate-800 transition-all shadow-md">
+          Get started for free
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="relative pt-10 pb-20 lg:pt-16 lg:pb-28 overflow-hidden bg-midnight">
+    
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left Content Column -->
+        <div class="lg:col-span-6 space-y-7">
+          
+          <!-- POWERED BY AI ✨ Top Pill Badge -->
+          <div class="inline-flex items-center gap-2 bg-[#0F1D33] text-white px-3.5 py-1 rounded-full text-xs font-semibold border border-sky-500/30 shadow-md">
+            <span class="uppercase tracking-widest text-[10px] font-extrabold text-slate-300">POWERED BY AI</span>
+            <span class="text-lightblue">✨</span>
+          </div>
+
+          <!-- Main Bold Headline -->
+          <h1 class="font-display font-extrabold text-5xl sm:text-6xl lg:text-7xl text-white tracking-tight leading-[1.06]">
+            Grow your creator business <br class="hidden sm:inline" />without limits
+          </h1>
+
+          <!-- Subheadline -->
+          <p class="text-slate-400 text-base sm:text-lg font-normal max-w-xl leading-relaxed">
+            Turn your expertise into a global brand. Sell digital products and services with intelligence designed to grow your business.
+          </p>
+
+          <!-- Primary CTA Button -->
+          <div class="pt-2">
+            <button id="hero-get-started" class="bg-white hover:bg-lightblue text-slate-950 font-extrabold text-sm sm:text-base px-8 py-3.5 rounded-full transition-all shadow-xl hover:scale-105 active:scale-95 flex items-center justify-center">
+              <span>Get started for free</span>
+            </button>
+          </div>
+
+          <!-- AS SEEN IN Press Logos Strip -->
+          <div class="pt-10 border-t border-slate-800/80">
+            <p class="text-[10px] uppercase tracking-widest font-extrabold text-slate-500 mb-4">
+              AS SEEN IN
+            </p>
+            <div class="flex items-center gap-8 text-slate-400 font-extrabold">
+              <div class="flex items-center gap-1 font-black text-2xl tracking-tighter text-slate-300">
+                <span class="bg-slate-300 text-midnight text-xs px-1 font-mono font-bold mr-1">TC</span> TechCrunch
+              </div>
+              <div class="font-serif italic font-bold text-xl text-slate-300">
+                yahoo! <span class="font-sans not-italic text-sm text-slate-400">finance</span>
+              </div>
+              <div class="font-mono text-sm tracking-wider font-extrabold text-slate-400">
+                US INSIDER
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right Column: Dotted World Map Projection & Floating Sales Card -->
+        <div class="lg:col-span-6 relative flex justify-center items-center">
+          
+          <div class="relative w-full max-w-lg aspect-square flex items-center justify-center">
+            
+            <div class="absolute w-[450px] h-[450px] bg-lightblue/15 rounded-full blur-[120px] pointer-events-none"></div>
+
+            <svg viewBox="0 0 700 700" class="w-full h-full text-lightblue drop-shadow-[0_0_20px_rgba(56,189,248,0.25)]">
+              <defs>
+                <clipPath id="globeClip">
+                  <circle cx="350" cy="350" r="320" />
+                </clipPath>
+              </defs>
+
+              <circle cx="350" cy="350" r="320" fill="#0A1426" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1.5" />
+              
+              <ellipse cx="350" cy="350" rx="320" ry="120" fill="none" stroke="#38BDF8" stroke-opacity="0.15" stroke-width="1" stroke-dasharray="6 6" />
+              <ellipse cx="350" cy="350" rx="320" ry="240" fill="none" stroke="#38BDF8" stroke-opacity="0.15" stroke-width="1" stroke-dasharray="6 6" />
+              <ellipse cx="350" cy="350" rx="160" ry="320" fill="none" stroke="#38BDF8" stroke-opacity="0.15" stroke-width="1" stroke-dasharray="6 6" />
+
+              <g clip-path="url(#globeClip)">
+                <g fill="currentColor">
+                  <circle cx="350" cy="200" r="4.5" opacity="0.9"/><circle cx="370" cy="190" r="4.5" opacity="0.9"/><circle cx="390" cy="210" r="4.5" opacity="0.9"/>
+                  <circle cx="340" cy="250" r="5" opacity="0.95"/><circle cx="360" cy="280" r="5" opacity="0.95"/><circle cx="380" cy="310" r="5" opacity="0.95"/>
+                  <circle cx="370" cy="360" r="5.5" opacity="0.95"/><circle cx="390" cy="400" r="5.5" opacity="0.95"/><circle cx="400" cy="450" r="5" opacity="0.9"/>
+                  <circle cx="360" cy="420" r="4.5" opacity="0.85"/><circle cx="340" cy="330" r="5" opacity="0.9"/>
+                  
+                  <circle cx="180" cy="240" r="4.5" opacity="0.8"/><circle cx="200" cy="220" r="4.5" opacity="0.8"/><circle cx="220" cy="260" r="4.5" opacity="0.8"/>
+                  <circle cx="210" cy="300" r="4.5" opacity="0.8"/><circle cx="230" cy="340" r="4.5" opacity="0.8"/><circle cx="260" cy="420" r="4.5" opacity="0.8"/>
+
+                  <circle cx="440" cy="220" r="4.5" opacity="0.85"/><circle cx="470" cy="210" r="4.5" opacity="0.85"/><circle cx="500" cy="240" r="4.5" opacity="0.85"/>
+                </g>
+              </g>
+
+              <circle cx="370" cy="360" r="14" fill="#38BDF8" opacity="0.25" class="animate-ping" />
+              <circle cx="370" cy="360" r="6" fill="#38BDF8" />
+              <circle cx="370" cy="360" r="2.5" fill="#070F1E" />
+
+              <circle cx="340" cy="365" r="10" fill="#38BDF8" opacity="0.25" class="animate-ping" />
+              <circle cx="340" cy="365" r="4.5" fill="#FFFFFF" />
+            </svg>
+
+            <!-- Floating Sales Card -->
+            <div class="absolute bottom-10 right-2 sm:right-6 z-20 bg-[#0E192D]/95 border border-slate-700/80 p-3.5 px-4 rounded-2xl shadow-2xl backdrop-blur-xl flex items-center gap-3.5 transition-all transform hover:scale-105">
+              <div class="w-10 h-10 rounded-full overflow-hidden border-2 border-lightblue flex-shrink-0">
+                <img src="/assets/creator_amara.jpg" alt="Creator" class="w-full h-full object-cover" />
+              </div>
+              <div>
+                <div class="text-xs font-bold text-white font-mono flex items-center gap-1.5">
+                  <span class="w-2 h-2 rounded-full bg-lightblue animate-pulse"></span>
+                  <span>NGN 20,000</span>
+                </div>
+                <div class="text-[11px] text-slate-400 font-medium">paid for subscription</div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FEATURE SWITCHER SECTION -->
+  <section class="py-20 bg-porcelain text-slate-950 border-t border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      
+      <div class="flex items-center justify-center mb-14">
+        <div class="bg-slate-200/90 p-1.5 rounded-full border border-slate-300/60 inline-flex flex-wrap justify-center gap-1.5 shadow-inner">
+          <button data-feature="storefront" class="ft-tab px-6 py-2.5 rounded-full text-xs font-bold text-slate-600 hover:text-slate-950 transition-all">
+            Storefront
+          </button>
+          <button data-feature="invoicing" class="ft-tab active px-6 py-2.5 rounded-full text-xs font-extrabold transition-all bg-white text-slate-950 shadow-md">
+            Invoicing
+          </button>
+          <button data-feature="bookings" class="ft-tab px-6 py-2.5 rounded-full text-xs font-bold text-slate-600 hover:text-slate-950 transition-all">
+            Bookings
+          </button>
+          <button data-feature="portfolio" class="ft-tab px-6 py-2.5 rounded-full text-xs font-bold text-slate-600 hover:text-slate-950 transition-all">
+            Portfolio
+          </button>
+          <button data-feature="inventory" class="ft-tab px-6 py-2.5 rounded-full text-xs font-bold text-slate-600 hover:text-slate-950 transition-all">
+            Inventory
+          </button>
+          <button data-feature="jobs" class="ft-tab px-6 py-2.5 rounded-full text-xs font-bold text-slate-600 hover:text-slate-950 transition-all">
+            Jobs
+          </button>
+        </div>
+      </div>
+
+      <div class="relative max-w-5xl mx-auto">
+        <div class="absolute -top-3.5 left-4 right-4 h-full bg-[#BAE6FD] rounded-3xl -z-10 transform -rotate-1 shadow-sm"></div>
+
+        <div id="feature-display-card" class="bg-[#7DD3FC] text-slate-950 rounded-3xl p-10 sm:p-14 shadow-2xl border border-sky-300/60 relative overflow-hidden transition-all">
+          <!-- Dynamic Content -->
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- INTERACTIVE PLAYGROUND (Light Blue Background Theme) -->
+  <section id="demo" class="py-24 bg-[#38BDF8] text-slate-950 border-t border-sky-400 relative overflow-hidden">
+    
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
+      
+      <!-- Section Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+        <div>
+          <div class="inline-flex items-center gap-2 bg-slate-950 text-white px-3.5 py-1 rounded-full text-[11px] font-mono font-bold mb-4 shadow-md">
+            <span class="w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span>
+            <span>STABLE OS v2.0 PLAYGROUND</span>
+          </div>
+          <h2 class="font-display font-extrabold text-3xl sm:text-5xl text-slate-950 tracking-tight leading-tight">
+            Test Drive Stable Verse Right Now
+          </h2>
+          <p class="text-slate-900/90 text-base sm:text-lg mt-3 max-w-xl font-medium">
+            Experience zero-latency instant compilation. Build your storefront, link page, or issue event passes right inside your browser.
+          </p>
+        </div>
+
+        <!-- Mode Switcher Pill Controls -->
+        <div class="flex items-center bg-slate-950/90 p-1.5 rounded-full border border-slate-950/30 self-start md:self-auto shadow-xl">
+          <button id="sb-tab-product" class="sb-btn active px-5 py-2.5 rounded-full text-xs font-extrabold bg-white text-slate-950 transition-all shadow-md flex items-center gap-2">
+            <span>🛍️</span> <span>Digital Store</span>
+          </button>
+          <button id="sb-tab-link" class="sb-btn px-5 py-2.5 rounded-full text-xs font-bold text-slate-300 hover:text-white transition-all flex items-center gap-2">
+            <span>🔗</span> <span>Smart Link</span>
+          </button>
+          <button id="sb-tab-pass" class="sb-btn px-5 py-2.5 rounded-full text-xs font-bold text-slate-400 hover:text-white transition-all flex items-center gap-2">
+            <span>🎟️</span> <span>Event Pass</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Main Interactive Studio Canvas Container -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        
+        <!-- Left Panel: macOS Style Visual Editor -->
+        <div class="lg:col-span-5 bg-slate-950 text-white border border-slate-900 rounded-3xl p-6 sm:p-8 shadow-2xl backdrop-blur-xl flex flex-col justify-between">
+          
+          <div class="flex items-center justify-between pb-5 border-b border-slate-800/80 mb-6">
+            <div class="flex items-center gap-2">
+              <span class="w-3 h-3 rounded-full bg-red-500/80"></span>
+              <span class="w-3 h-3 rounded-full bg-yellow-500/80"></span>
+              <span class="w-3 h-3 rounded-full bg-green-500/80"></span>
+            </div>
+            <span class="text-[11px] font-mono text-slate-400">STUDIO_EDITOR.config</span>
+          </div>
+
+          <div id="sandbox-form-container" class="space-y-5">
+            <!-- Dynamic Controls -->
+          </div>
+
+          <div class="pt-6 border-t border-slate-800/80 text-[11px] text-slate-500 font-mono flex items-center justify-between mt-6">
+            <span>Compiler status: <span class="text-lightblue font-bold">READY</span></span>
+            <span>Latency: <span class="text-white">0.2ms</span></span>
+          </div>
+
+        </div>
+
+        <!-- Right Panel: Live Device Preview Window -->
+        <div class="lg:col-span-7 bg-slate-950 text-white border border-slate-900 rounded-3xl p-6 sm:p-8 shadow-2xl flex flex-col justify-between min-h-[480px]">
+          
+          <div class="flex items-center justify-between pb-4 border-b border-slate-800/80 mb-6">
+            <div class="flex items-center gap-2 text-xs font-mono">
+              <span class="w-2.5 h-2.5 rounded-full bg-lightblue animate-pulse"></span>
+              <span class="text-slate-300 font-bold uppercase tracking-wider">LIVE PREVIEW ENGINE</span>
+            </div>
+            <span class="text-[11px] bg-slate-900 border border-slate-800 text-lightblue px-3 py-1 rounded-full font-mono">amara.stableverse.co</span>
+          </div>
+
+          <div id="sandbox-preview-container" class="flex-grow flex flex-col justify-center items-center py-4">
+            <!-- Dynamic Render Card -->
+          </div>
+
+          <div class="pt-6 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="text-xs text-slate-400 flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-sky-400"></span>
+              <span>Instant client fulfillment & payout enabled</span>
+            </div>
+
+            <button id="simulate-checkout-btn" class="w-full sm:w-auto bg-white hover:bg-slate-100 text-slate-950 font-extrabold text-xs px-7 py-3.5 rounded-full transition-all shadow-xl hover:scale-105 active:scale-95 flex items-center justify-center gap-2">
+              <span>Simulate Instant Purchase</span>
+              <span class="text-sm">&rarr;</span>
+            </button>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- COMMUNITY STORIES -->
+  <section id="creators" class="py-24 bg-porcelain text-slate-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="bg-slate-950 text-lightblue font-bold text-xs uppercase px-3.5 py-1.5 rounded-full tracking-wider mb-3 inline-block">
+          COMMUNITY STORIES
+        </span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-5xl text-slate-950 tracking-tight">
+          Empowering creators across Africa & globally
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <div class="bg-white border border-slate-200/80 rounded-3xl p-7 shadow-lg flex flex-col justify-between hover:shadow-xl transition-all">
+          <div>
+            <div class="flex items-center gap-4 mb-6">
+              <img src="/assets/creator_amara.jpg" alt="Amara" class="w-14 h-14 rounded-2xl object-cover border-2 border-lightblue" />
+              <div>
+                <h3 class="font-bold text-slate-950 text-lg">Amara Okafor</h3>
+                <p class="text-xs text-slate-500 font-medium">Digital Author • Lagos</p>
+              </div>
+            </div>
+            <p class="text-slate-600 text-sm leading-relaxed mb-6 italic">
+              "Stable Verse consolidated my e-books, course builder, and link page into one URL. My monthly revenue grew 40% in two months."
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex justify-between items-center text-xs">
+            <span class="text-slate-500 font-medium">Monthly Revenue</span>
+            <span class="font-mono font-bold text-slate-950 text-sm">NGN 2.4M</span>
+          </div>
+        </div>
+
+        <div class="bg-white border border-slate-200/80 rounded-3xl p-7 shadow-lg flex flex-col justify-between hover:shadow-xl transition-all">
+          <div>
+            <div class="flex items-center gap-4 mb-6">
+              <img src="/assets/creator_chidi.jpg" alt="Chidi" class="w-14 h-14 rounded-2xl object-cover border-2 border-slate-950" />
+              <div>
+                <h3 class="font-bold text-slate-950 text-lg">Chidi Mensah</h3>
+                <p class="text-xs text-slate-500 font-medium">UX Lead & Consultant • Accra</p>
+              </div>
+            </div>
+            <p class="text-slate-600 text-sm leading-relaxed mb-6 italic">
+              "My portfolio went live in 15 minutes. Landed 3 remote US contracts directly from the jobs board integration."
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex justify-between items-center text-xs">
+            <span class="text-slate-500 font-medium">Contracts Landed</span>
+            <span class="font-mono font-bold text-slate-950 text-sm">$34,000</span>
+          </div>
+        </div>
+
+        <div class="bg-white border border-slate-200/80 rounded-3xl p-7 shadow-lg flex flex-col justify-between hover:shadow-xl transition-all">
+          <div>
+            <div class="flex items-center gap-4 mb-6">
+              <div class="w-14 h-14 rounded-2xl overflow-hidden border-2 border-lightblue flex-shrink-0">
+                <img src="/assets/event_summit.jpg" alt="Event" class="w-full h-full object-cover" />
+              </div>
+              <div>
+                <h3 class="font-bold text-slate-950 text-lg">Ngozi & Tech Summit</h3>
+                <p class="text-xs text-slate-500 font-medium">Event Producer • Abuja</p>
+              </div>
+            </div>
+            <p class="text-slate-600 text-sm leading-relaxed mb-6 italic">
+              "Gate check-in with the Stable QR scanner took 2 seconds per person. Paystack settlement was instant."
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex justify-between items-center text-xs">
+            <span class="text-slate-500 font-medium">Tickets Issued</span>
+            <span class="font-mono font-bold text-slate-950 text-sm">1,250 Passes</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PRICING SECTION -->
+  <section id="pricing" class="py-24 bg-white border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="bg-lightblue text-slate-950 font-extrabold text-xs uppercase px-3.5 py-1.5 rounded-full tracking-wider mb-4 inline-block">
+          PRICING TIERS
+        </span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-5xl text-slate-950 tracking-tight">
+          Simple transparent pricing
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+        
+        <div class="bg-porcelain border border-slate-200 rounded-3xl p-8 flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-bold uppercase text-slate-500 mb-2">Free Starter</div>
+            <h3 class="font-display font-extrabold text-2xl text-slate-950 mb-4">Kickstart</h3>
+            <div class="font-display font-black text-4xl text-slate-950 mb-6">$0</div>
+            <ul class="space-y-3 text-xs text-slate-700 mb-8">
+              <li>✓ 3 Digital Products</li>
+              <li>✓ 1 Link-in-Bio Page</li>
+              <li>✓ Event Ticketing (50 tickets)</li>
+            </ul>
+          </div>
+          <button class="w-full bg-white hover:bg-slate-50 text-slate-900 font-bold text-xs py-3.5 rounded-xl border border-slate-300">Start Free</button>
+        </div>
+
+        <div class="bg-midnight text-white rounded-3xl p-8 flex flex-col justify-between shadow-2xl border-2 border-lightblue scale-105 relative">
+          <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-lightblue text-slate-950 font-black text-[10px] uppercase px-3.5 py-1 rounded-full">MOST POPULAR</div>
+          <div>
+            <div class="text-xs font-bold uppercase text-lightblue mb-2">Creator Pro</div>
+            <h3 class="font-display font-extrabold text-3xl text-white mb-4">Pro Unlimited</h3>
+            <div class="font-display font-black text-5xl text-white mb-6">$19 <span class="text-xs text-slate-400 font-normal">/ mo</span></div>
+            <ul class="space-y-3.5 text-xs text-slate-200 mb-8">
+              <li><span class="text-lightblue font-bold">✓</span> Unlimited Products & Courses</li>
+              <li><span class="text-lightblue font-bold">✓</span> Custom Domain Portfolio</li>
+              <li><span class="text-lightblue font-bold">✓</span> Event QR Gate Scanner</li>
+              <li><span class="text-lightblue font-bold">✓</span> Inventory SKU Manager</li>
+            </ul>
+          </div>
+          <button class="w-full bg-lightblue hover:bg-sky-400 text-slate-950 font-extrabold text-xs py-4 rounded-xl shadow-lg">Start 14-Day Free Trial</button>
+        </div>
+
+        <div class="bg-porcelain border border-slate-200 rounded-3xl p-8 flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-bold uppercase text-slate-500 mb-2">Scale & Team</div>
+            <h3 class="font-display font-extrabold text-2xl text-slate-950 mb-4">Enterprise</h3>
+            <div class="font-display font-black text-4xl text-slate-950 mb-6">$49 <span class="text-xs text-slate-400 font-normal">/ mo</span></div>
+            <ul class="space-y-3 text-xs text-slate-700 mb-8">
+              <li>✓ Everything in Pro</li>
+              <li>✓ 5 Team Seats</li>
+              <li>✓ Remote Job Employer Posts</li>
+              <li>✓ 0.5% Platform Fee</li>
+            </ul>
+          </div>
+          <button class="w-full bg-slate-950 hover:bg-slate-800 text-white font-bold text-xs py-3.5 rounded-xl">Contact Sales</button>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-midnight text-slate-400 text-xs py-12 border-t border-slate-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row justify-between items-center gap-6">
+      <div class="flex items-center gap-2.5">
+        <div class="w-7 h-7 rounded-lg bg-slate-900 text-lightblue flex items-center justify-center font-black text-xs p-1 border border-slate-800">
+          <svg class="w-full h-full text-lightblue" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M25 32 C25 22, 38 20, 52 20 L74 20 C82 20, 84 26, 78 34 L42 74 C34 82, 22 78, 22 66 L22 62 C22 50, 36 48, 54 48 L76 48" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="76" cy="74" r="7" fill="currentColor" />
+          </svg>
+        </div>
+        <span class="font-display font-bold text-white text-base">stable<span class="text-sky-400 font-normal">verse</span></span>
+      </div>
+      <div>© 2026 Stable Verse Inc. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="fixed bottom-6 left-6 z-50 space-y-3 pointer-events-none"></div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
